@@ -1,0 +1,6 @@
+# Pinned to 4.10 on purpose: OpenCV 5 removed the Haar CascadeClassifier
+# used by this project, so do NOT upgrade to opencv 5.x.
+opencv-python==4.10.0.84
+numpy>=1.26
+matplotlib>=3.8
+streamlit>=1.30
